@@ -1,0 +1,26 @@
+global-exclude *
+
+recursive-include qwen_asr *.py *.pyi py.typed
+recursive-include qwen_asr *.dict
+recursive-include spri *.py
+recursive-include tests *.py
+
+include qwen3_asr_sft.py
+include evaluate_st_new.py
+include moe_deepseek_stats.py
+include train_common.sh
+include train_spri.sh
+include train_dense_baseline.sh
+include train_naive_upcycling.sh
+include train_drop_upcycling.sh
+include assets/spri_pipeline.png
+include assets/main_results.png
+
+include LICENSE
+include NOTICE
+include README.md
+include README_CN.md
+include MANIFEST.in
+include pyproject.toml
+
+prune qwen_asr.egg-info

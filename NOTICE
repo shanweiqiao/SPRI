@@ -1,0 +1,9 @@
+SPRI: SVD-Partitioned Residual Initialization for Data-Constrained MoE Upcycling
+Copyright 2026 SPRI Authors
+
+This repository includes modified source code from Qwen3-ASR:
+https://github.com/QwenLM/Qwen3-ASR
+
+The Qwen3-ASR source and this repository are distributed under the Apache
+License, Version 2.0. Model weights, datasets, and optional third-party
+dependencies are subject to their own licenses and terms.
